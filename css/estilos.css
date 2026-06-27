@@ -5,9 +5,10 @@
    =========================================================== */
 :root {
 
---color-primario:#0066CC;
---color-secundario:#1B1B1B;
---color-fondo:#F4F7FA;
+--color-primario: #2E75B6;     /* PERSONALIZA */
+  --color-secundario: #1A1A1A;   /* PERSONALIZA */
+  --color-fondo: #F5F7FA;         /* PERSONALIZA */
+  
   --color-fondo-oscuro: #1A1A1A;
   --color-texto-oscuro: #F5F7FA;
   --color-tarjeta: #FFFFFF;
